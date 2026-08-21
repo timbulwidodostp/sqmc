@@ -1,0 +1,5 @@
+0
+1
+2
+3
+p sqmc Squared multiple correlation Use sqmc With STATA 19

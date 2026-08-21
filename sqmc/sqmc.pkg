@@ -1,0 +1,4 @@
+D 'sqmc': Squared multiple correlation Use sqmc With STATA 19
+D
+F sqmc.ado
+F sqmc.sthlp
