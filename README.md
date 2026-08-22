@@ -1,6 +1,8 @@
 # sqmc
 Squared multiple correlation Use sqmc With STATA 19
 
+https://www.youtube.com/watch?v=wqDHUFDFy6Q
+
 Olah Data Semarang
 
 WA: +6285227746673 (085227746673)
